@@ -16,7 +16,7 @@ Astro runs with `output: "server"` and the Node adapter. Locale selection is han
 Requirements: Node.js 22.12 or newer.
 
 ```bash
-npm ci
+npm install
 npm run dev
 ```
 
