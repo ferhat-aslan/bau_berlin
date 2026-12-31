@@ -1,0 +1,11 @@
+{
+  "eyebrow": "Ausgewählte Projekte",
+  "title": "Aus Ideen werden\nLieblingsorte.",
+  "description": "Wohnungen, Gewerberäume und Gastrokonzepte mit einer klaren Idee, hochwertigen Materialien und Blick fürs Detail.",
+  "items": [
+    { "category": "Innenausbau / Prenzlauer Berg", "title": "Eine Küche mit mehr Leben", "description": "Warme Materialien, klare Linien und eine Küche, die jeden Tag funktioniert.", "image": "https://images.unsplash.com/photo-1556912173-3bb406ef7e77?auto=format&fit=crop&w=1600&q=85", "alt": "Helle Küche nach einer Renovierung" },
+    { "category": "Office / Mitte", "title": "Work with purpose", "description": "Eine ruhige, flexible Arbeitswelt mit guter Akustik und einer starken Atmosphäre.", "image": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1600&q=85", "alt": "Modernes Büro in Berlin" },
+    { "category": "Gastro / Kreuzberg", "title": "Raum für Geschmack", "description": "Ein Restaurantausbau, der Material, Licht und Gastlichkeit zusammenbringt.", "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=85", "alt": "Modernes Restaurantinterieur" }
+  ],
+  "cta": "Ähnliches Projekt besprechen"
+}

@@ -1,0 +1,26 @@
+---
+import Layout from '@layouts/Layout.astro';
+import '@styles/global.css';
+import Container from '@components/ui/layout/Container.astro';
+import Section from '@components/ui/layout/Section.astro';
+import SectionHeader from '@components/ui/molecules/SectionHeader.astro';
+import Button from '@components/ui/atoms/Button.astro';
+---
+
+<Layout locale="de" title="Berlin Renovate | Datenschutz" description="Datenschutzinformationen für Berlin Renovate." renderNavbar={false} renderMobileDrawer={false} renderFooter={false}>
+  <Section>
+    <Container>
+      <SectionHeader
+        title="Datenschutz bei Berlin Renovate."
+        description="Diese Website ist eine gestaltete Projektversion. Vor dem Live-Betrieb muss eine vollständige Datenschutzerklärung ergänzt werden, die den tatsächlichen Formular- und Analyse-Diensten entspricht."
+      />
+      <div class="grid max-w-3xl gap-10">
+        <section><h2 class="text-2xl font-semibold">Kontaktformular</h2><p>Das Formular validiert Eingaben derzeit nur im Browser. Im aktuellen Projektstand werden keine Nachrichten versendet. Vor dem Live-Betrieb muss ein sicherer Formularservice verbunden und diese Erklärung entsprechend aktualisiert werden.</p></section>
+        <section><h2 class="text-2xl font-semibold">Hosting and map</h2><p>Hosting and infrastructure providers may process standard technical connection data. The map is provided by OpenStreetMap, and your browser connects to that provider when it loads. Google Analytics and Clarity IDs are not configured in this template.</p></section>
+        <section><h2 class="text-2xl font-semibold">Sample content</h2><p>Names, project descriptions and reviews illustrate the template layout. They do not describe services provided by a real company.</p></section>
+      </div>
+      <Button href="/" class="mt-10">Zurück zu Berlin Renovate</Button>
+      <a class="language-switch mt-10" href="/en/privacy-policy/" lang="en" aria-label="Switch language to English">EN</a>
+    </Container>
+  </Section>
+</Layout>

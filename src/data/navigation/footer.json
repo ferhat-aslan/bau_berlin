@@ -1,0 +1,19 @@
+{
+  "about": "Renovierung, Energie und Innenausbau mit einem klaren Blick für Räume.",
+  "contactTitle": "Kontakt",
+  "copyrightText": "Alle Rechte vorbehalten.",
+  "attribution": { "label": "Astro project", "href": "https://astro.build/", "prefix": "Gebaut mit ", "linkLabel": "Astro" },
+  "aria": { "quickNav": "Schnellnavigation und Dokumente", "legalDocs": "Rechtliche Dokumente" },
+  "columns": [
+    { "title": "Entdecken", "links": [
+      { "label": "Leistungen", "href": "/#uslugi" },
+      { "label": "Projekte", "href": "/#realizacje" },
+      { "label": "Warum wir", "href": "/#dlaczego-my" },
+      { "label": "Kontakt", "href": "/#kontakt" }
+    ] },
+    { "title": "Rechtliches", "links": [{ "label": "Datenschutz", "href": "/privacy-policy/" }] }
+  ],
+  "legal": [{ "label": "Datenschutz", "href": "/privacy-policy/" }],
+  "newsletter": { "title": "Newsletter", "description": "Gelegentliche Notizen zu Räumen, Material und Energie.", "placeholder": "Ihre E-Mail-Adresse", "consent": "Ich akzeptiere die Datenschutzerklärung." },
+  "promo": { "tagline": "Klar starten", "title": "Haben Sie ein Projekt im Kopf?", "description": "Erzählen Sie uns, was Sie bauen, renovieren oder neu gestalten möchten.", "ctaLabel": "Kontakt aufnehmen", "ctaHref": "/#kontakt", "imageSrc": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85", "imageAlt": "Modernes Interieur" }
+}

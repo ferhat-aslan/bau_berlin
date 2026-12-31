@@ -1,0 +1,18 @@
+{
+  "eyebrow": "Warum Berlin Renovate",
+  "title": "Ein gutes Ergebnis beginnt\nmit guter Zusammenarbeit.",
+  "image": "https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=1600&q=85",
+  "imageAlt": "Modernes Wohninterieur mit natürlichen Materialien",
+  "gallery": [
+    { "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85", "alt": "Heller Wohnraum" },
+    { "image": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85", "alt": "Detail eines renovierten Interieurs" },
+    { "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85", "alt": "Wohnzimmer mit maßgefertigten Details" },
+    { "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=85", "alt": "Modernisiertes Haus" }
+  ],
+  "items": [
+    { "title": "Klarer Leistungsumfang", "description": "Vor dem Angebot klären wir, was zum Projekt gehört und was als Nächstes passiert." },
+    { "title": "Kommunikation auf Augenhöhe", "description": "Entscheidungen und Änderungen besprechen wir gemeinsam – ohne Überraschungen." },
+    { "title": "Lösungen, die passen", "description": "Materialien und Umfang richten sich nach dem Raum, dem Budget und Ihrem Alltag." },
+    { "title": "Blick fürs Detail", "description": "Wir arbeiten sauber und achten darauf, dass die letzten fünf Prozent genauso stimmen." }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "defaultTitle": "Berlin Renovate | Renovierung, Solar & Elektro in Berlin",
+  "defaultDescription": "Berlin Renovate plant und realisiert Renovierungen, Solar, Elektroinstallationen sowie Restaurant-, Café- und Büroausbau in Berlin.",
+  "defaultOgImage": "/assets/placeholders/image-landscape.svg",
+  "index": true,
+  "follow": true,
+  "analytics": {
+    "googleAnalyticsId": "",
+    "googleTagManagerId": "",
+    "clarityId": ""
+  }
+}

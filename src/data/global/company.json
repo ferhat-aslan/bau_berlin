@@ -1,0 +1,23 @@
+{
+  "fullName": "Berlin Renovate",
+  "name": "Berlin Renovate",
+  "branding": {
+    "icon": "building",
+    "font": "Instrument Sans",
+    "tagline": "Räume, die weiterdenken.",
+    "logoImage": "/logo.svg",
+    "favicon": "/logo.svg",
+    "logoSuffix": "Berlin"
+  },
+  "tagline": "Räume, die weiterdenken.",
+  "email": "hallo@berlin-renovate.de",
+  "phone": "+49 (0)30 00000000",
+  "address": "Berlin & Umgebung",
+  "zipCode": "10115",
+  "city": "Berlin",
+  "hours": "Mo–Fr, 08:00–18:00",
+  "socials": {
+    "instagram": "https://www.instagram.com/",
+    "linkedin": "https://www.linkedin.com/"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "eyebrow": "Was wir machen",
+  "title": "Alles aus einer Hand.\nGut gemacht.",
+  "items": [
+    { "title": "Renovierung & Sanierung", "description": "Wände, Böden, Decken und komplette Räume – sauber geplant und präzise umgesetzt." },
+    { "title": "Solar & Photovoltaik", "description": "Mehr Unabhängigkeit für Ihr Zuhause oder Unternehmen mit intelligenter Solarenergie." },
+    { "title": "Elektroinstallation", "description": "Moderne, sichere und effiziente Elektroarbeiten für Neubau, Umbau und Gewerbe." }
+  ]
+}

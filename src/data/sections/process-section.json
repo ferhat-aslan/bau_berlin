@@ -1,0 +1,12 @@
+{
+  "eyebrow": "So arbeiten wir",
+  "title": "Vom ersten Gespräch\nbis zum fertigen Raum.",
+  "description": "Ein klarer Ablauf macht komplexe Projekte leichter – von der ersten Idee bis zur Übergabe.",
+  "steps": [
+    { "title": "Kennenlernen", "description": "Wir hören zu, sehen uns den Ort an und verstehen Ihre Ziele." },
+    { "title": "Planung & Angebot", "description": "Sie erhalten eine klare Idee, einen Zeitplan und ein transparentes Angebot." },
+    { "title": "Umsetzung", "description": "Unser Team arbeitet sauber, zuverlässig und mit Blick fürs Detail." },
+    { "title": "Übergabe", "description": "Wir prüfen gemeinsam das Ergebnis – bis wirklich alles passt." }
+  ],
+  "cta": "Projekt beschreiben"
+}

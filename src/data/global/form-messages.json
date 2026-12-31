@@ -1,0 +1,23 @@
+{
+  "submitLabel": "Anfrage senden",
+  "submittingLabel": "Wird gesendet …",
+  "loadingTitle": "Ihre Anfrage wird vorbereitet",
+  "loadingMessage": "Einen Moment bitte.",
+  "successTitle": "Anfrage vorbereitet",
+  "errorTitle": "Anfrage konnte nicht vorbereitet werden",
+  "resetLabel": "Weitere Anfrage",
+  "retryLabel": "Erneut versuchen",
+  "successMessage": "Ihre Anfrage ist bereit. Der Live-Versand muss noch verbunden werden.",
+  "errorMessage": "Etwas ist schiefgelaufen. Bitte versuchen Sie es später erneut.",
+  "networkError": "Netzwerkfehler. Bitte prüfen Sie Ihre Verbindung.",
+  "privacyNote": "Mit dem Absenden akzeptieren Sie die Datenschutzerklärung.",
+  "privacyLinkLabel": "Datenschutzerklärung",
+  "privacyHref": "/privacy-policy/",
+  "heading": "Nachricht senden",
+  "rodoConsent": "Ich stimme der Verarbeitung meiner Angaben zur Beantwortung meiner Anfrage zu.",
+  "defaultFields": [
+    { "name": "name", "label": "Name", "type": "text", "required": true, "placeholder": "Ihr Name", "autoComplete": "name" },
+    { "name": "email", "label": "E-Mail", "type": "email", "required": true, "placeholder": "ihre@email.de", "autoComplete": "email" },
+    { "name": "message", "label": "Nachricht", "type": "textarea", "required": true, "placeholder": "Erzählen Sie uns von Ihrem Projekt …", "rows": 5 }
+  ]
+}

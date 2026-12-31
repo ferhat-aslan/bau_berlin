@@ -1,0 +1,12 @@
+{
+  "title": "Gut zu wissen,\nbevor wir starten.",
+  "description": "Ein paar Antworten, die Ihnen die erste Anfrage leichter machen.",
+  "items": [
+    { "question": "Wie bereite ich mich auf das erste Gespräch vor?", "answer": "Beschreiben Sie kurz die geplanten Arbeiten, den Ort und Ihren Wunschzeitraum. Fotos oder Pläne helfen, sind aber am Anfang nicht notwendig." },
+    { "question": "Was beeinflusst den Preis?", "answer": "Der Umfang hängt unter anderem von der Immobilie, dem Zustand, den Materialien und den Details des Projekts ab. Nach dem Kennenlernen können wir konkreter werden." },
+    { "question": "Kann ich nur einen Teil der Arbeiten beauftragen?", "answer": "Ja. Wir besprechen individuell, welche Aufgaben wir übernehmen und wie sie sich mit anderen Gewerken verbinden." },
+    { "question": "Wer wählt die Materialien aus?", "answer": "Wir besprechen Materialien gemeinsam – passend zu Ihrem Geschmack, dem Raum und den technischen Anforderungen." },
+    { "question": "Wie wird der Zeitplan festgelegt?", "answer": "Sobald Umfang, Verfügbarkeit und Materialien klar sind, legen wir die nächsten Termine gemeinsam fest." },
+    { "question": "Arbeiten Sie auch außerhalb Berlins?", "answer": "Das hängt von Ort und Umfang ab. Schreiben Sie uns einfach, wo sich das Projekt befindet." }
+  ]
+}

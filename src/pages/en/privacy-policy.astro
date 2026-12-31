@@ -1,0 +1,22 @@
+---
+import Layout from '@layouts/Layout.astro';
+import Container from '@components/ui/layout/Container.astro';
+import Section from '@components/ui/layout/Section.astro';
+import SectionHeader from '@components/ui/molecules/SectionHeader.astro';
+import Button from '@components/ui/atoms/Button.astro';
+---
+
+<Layout locale="en" canonical="/en/privacy-policy/" title="Berlin Renovate | Privacy policy" description="Privacy information for Berlin Renovate.">
+  <Section>
+    <Container>
+      <SectionHeader title="Privacy at Berlin Renovate." description="This project version still needs a complete privacy policy matching the final form and analytics services before launch." />
+      <div class="grid max-w-3xl gap-10">
+        <section><h2 class="text-2xl font-semibold">Contact form</h2><p>The current form only validates fields in the browser and does not send messages. Connect a secure form service before launch and update this page to describe the actual data processing.</p></section>
+        <section><h2 class="text-2xl font-semibold">Hosting and map</h2><p>Hosting and infrastructure providers may process standard technical connection data. The map is provided by OpenStreetMap, and your browser connects to that provider when it loads. Google Analytics and Clarity IDs are not configured in this template.</p></section>
+        <section><h2 class="text-2xl font-semibold">Sample content</h2><p>Names, project descriptions and reviews illustrate the template layout. They do not describe services provided by a real company.</p></section>
+      </div>
+      <Button href="/en/" class="mt-10">Back to Berlin Renovate</Button>
+      <a class="language-switch mt-10" href="/privacy-policy/" lang="de" aria-label="Switch language to German">DE</a>
+    </Container>
+  </Section>
+</Layout>

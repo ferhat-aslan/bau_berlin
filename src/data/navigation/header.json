@@ -1,0 +1,15 @@
+{
+  "items": [
+    { "label": "Leistungen", "href": "/#uslugi" },
+    { "label": "Projekte", "href": "/#realizacje" },
+    { "label": "Über uns", "href": "/#dlaczego-my" }
+  ],
+  "cta": { "label": "Kontakt", "href": "/#kontakt", "hoverLabel": "Gespräch starten" },
+  "aria": {
+    "menuOpen": "Navigation öffnen",
+    "menuClose": "Navigation schließen",
+    "menuExpand": "Untermenü öffnen",
+    "navMain": "Hauptnavigation",
+    "drawer": "Navigationsmenü"
+  }
+}

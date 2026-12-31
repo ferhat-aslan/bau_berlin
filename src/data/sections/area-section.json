@@ -1,0 +1,7 @@
+{
+  "title": "Nah an Ihrem\nProjekt.",
+  "description": "Wir arbeiten in Berlin und Umgebung. Die genaue Möglichkeit klären wir anhand von Ort und Leistungsumfang.",
+  "location": { "latitude": 52.520008, "longitude": 13.404954, "label": "Berlin Mitte", "shortLabel": "Berlin", "zoom": 11, "districtZoom": 13 },
+  "scopes": ["Wohnungen", "Häuser", "Restaurants & Cafés", "Büros"],
+  "cta": "Verfügbarkeit prüfen"
+}
